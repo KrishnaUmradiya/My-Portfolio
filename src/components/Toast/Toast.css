@@ -1,0 +1,21 @@
+.toast {
+  position: fixed;
+  z-index: 100;
+  right: 24px;
+  bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 20px;
+  color: var(--ink);
+  background: #fff;
+  border: 1px solid rgba(13, 148, 136, .3);
+  border-radius: 16px;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, .12);
+  opacity: 0;
+  transform: translateY(100px);
+  pointer-events: none;
+  transition: .35s cubic-bezier(.22, 1, .36, 1);
+}
+.toast svg { color: var(--teal); }
+.toast.show { opacity: 1; transform: translateY(0); }

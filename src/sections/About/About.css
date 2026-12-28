@@ -1,0 +1,15 @@
+.about-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: 22px; }
+.about-bio { padding: 36px; }
+.about-bio p { color: var(--muted); font-size: 16px; line-height: 1.85; }
+.about-bio p + p { margin-top: 17px; font-size: 14px; }
+.tag-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 25px; }
+.tag-list span { padding: 7px 11px; color: var(--muted); background: #f8fafc; border: 1px solid var(--border); border-radius: 999px; font: 11px var(--font-mono); }
+.stats-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 15px; }
+.stat-card { padding: 23px; }
+.stat-label { font: 600 10px var(--font-mono); letter-spacing: .08em; }
+.stat-label.teal { color: var(--teal); }
+.stat-label.amber { color: var(--amber); }
+.stat-card strong { display: block; margin-top: 13px; color: var(--ink); font: 700 25px var(--font-display); }
+.stat-card p { margin-top: 6px; color: var(--muted); font-size: 11px; line-height: 1.5; }
+@media (max-width: 850px) { .about-grid { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { .about-bio { padding: 25px; } .stats-grid { gap: 10px; } .stat-card { padding: 17px; } .stat-card strong { font-size: 21px; } }
